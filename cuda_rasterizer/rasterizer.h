@@ -50,6 +50,7 @@ namespace CudaRasterizer
 			const bool prefiltered,
 			float* out_color,
 			int* is_used,
+			int* max_id,
 			int* radii = nullptr,
 			bool debug = false);
 
